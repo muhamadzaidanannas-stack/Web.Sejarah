@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>History - By Nass</title>
+    <meta
+      name="description"
+      content="Tugas Website Sejarah Muhamad Zaidan Annas"
+    />
+    <meta property="og:title" content="Muhamad Zaidan Annas - Dev" />
+    <meta
+      property="og:description"
+      content="Tugas Website Sejarah Muhamad Zaidan Annas"
+    />
+    <meta property="og:url" content="" />
+    <meta property="og:site_name" content="Danz.dev" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:image" content="" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:height" content="630" />
+    <meta property="og:image:alt" content="Website Sejarah" />
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <ul>
+          <li>Muhamad Zaidan Annas</li>
+        </ul>
+
+        <div>
+          <figure class="right-logo" id="menu-btn">
+            <img src="image/wikrama.png" alt="logo" />
+          </figure>
+
+          <ul class="dropdown-box" id="menu-nav">
+            <li>
+              <a href="profile.html"><i class="ph ph-user"></i>Who I Am?</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <article class="artikel">
+          <h2 class="judulKetik">Dampak Penjajahan Terhadap IPTEK</h2>
+        </article>
+
+        <section>
+          <article class="motivation">
+            <q
+              >Perjuanganku lebih mudah karena mengusir penjajah, tapi
+              perjuanganmu akan lebih sulit karena melawan bangsamu sendiri.</q
+            >
+            <p class="info-motivation">#Ir.Soekarno</p>
+          </article>
+        </section>
+
+        <section>
+          <nav class="history-container">
+            <h2>SEJARAH</h2>
+            <div class="link-wrapper">
+              <a href="iptek.html" class="history-link">Link Sejarah</a>
+            </div>
+          </nav>
+        </section>
+      </section>
+    </main>
+
+    <script>
+      const menuBtn = document.getElementById("menu-btn");
+      const navMenu = document.getElementById("menu-nav");
+
+      menuBtn.addEventListener("click", (e) => {
+        navMenu.classList.toggle("active");
+        e.stopPropagation();
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!navMenu.contains(e.target)) {
+          navMenu.classList.remove("active");
+        }
+      });
+    </script>
+  </body>
+</html>
